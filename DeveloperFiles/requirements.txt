@@ -1,0 +1,5 @@
+# No external dependencies required
+# Standard libraries used: tkinter, socket, sys, os, json, struct, binascii, filedialog
+
+# Run:
+# pip install -r requirements.txt

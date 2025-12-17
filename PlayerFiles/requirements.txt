@@ -1,0 +1,8 @@
+# External dependencies
+# Standard libraries used: tkinter, socket, sys, os, json, struct, binascii, threading, subprocess
+
+# Run:
+# pip install -r requirements.txt
+
+# MacOS Tkinker Problem:
+# brew install tcl-tk  (and reinstall python)
